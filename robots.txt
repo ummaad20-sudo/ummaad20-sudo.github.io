@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /admin/
+Disallow: /company-profile-pt-tri-insani-mubdi.pdf
 
 Sitemap: https://triinsanimubdi.com/sitemap.xml
